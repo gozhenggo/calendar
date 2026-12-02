@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>B 站抽奖日历</title>
+  <meta name="description" content="查看已参加的 B 站抽奖：待核对结果、今日开奖、月历与明细。数据可在本地编辑。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-top">
+        <h1>B 站抽奖日历</h1>
+        <p class="clock" id="clock" aria-live="polite"></p>
+      </div>
+      <p class="lead">按开奖时间查看已参加的 B 站抽奖，点开动态链接即可去原帖操作或核对开奖。时间为北京时间。</p>
+      <p class="meta" id="meta"></p>
+    </header>
+    <main id="app">
+      <p class="empty">正在载入数据…</p>
+    </main>
+    <footer class="foot">
+      <p>这是一份可本地打开的静态页面。更新抽奖记录请同时编辑 <code>data.js</code> 和 <code>data/lotteries.json</code>，说明见 <code>README.md</code>。</p>
+    </footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
